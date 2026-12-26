@@ -1,0 +1,16 @@
+v 3
+d ghtraffic. Views and clones of your GitHub repositories in the last 14 days
+d
+d {cmd:ghtraffic} shows the numbers of GitHub's Insights > Traffic page for all your
+d public repositories in one table: views, unique visitors, clones and unique
+d cloners in the last 14 days. The results are stored in r().
+d
+d A GitHub token with the read-only repository permission Administration is
+d needed; {cmd:help ghtraffic} describes how to create and save it.
+d
+d Program by Barna Szabó-Söderberg, Karolinska Institutet (barna.szabo@ki.se)
+d Developed using substantial work from Claude AI (Anthropic), with human supervision.
+d Requires: Stata 17 or later (tested on Stata 19)
+d Distribution-Date: 20261226
+f ghtraffic.ado
+f ghtraffic.sthlp
