@@ -50,6 +50,7 @@ by automated tools.
 
 - `ghtraffic.ado`: the command
 - `ghtraffic.sthlp`: the help file
+- `ghtraffic.pdf`: the help file as PDF, for reading without Stata
 - `ghtraffic.pkg`, `stata.toc`: package files for `net install`
 
 ## AI disclosure
