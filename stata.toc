@@ -1,4 +1,4 @@
 v 3
-d ghtraffic: views and clones of your GitHub repositories in the last 14 days
+d ghtraffic: views of your GitHub repositories in the last 14 days
 d Program by Barna Szabó-Söderberg
-p ghtraffic Views and clones of your GitHub repositories in the last 14 days
+p ghtraffic Views of your GitHub repositories in the last 14 days

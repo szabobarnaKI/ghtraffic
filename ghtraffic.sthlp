@@ -1,11 +1,11 @@
 {smcl}
-{* *! version 0.2.1  26dec2026}{...}
+{* *! version 0.3.0  29dec2026}{...}
 {vieweralsosee "ghpull" "help ghpull"}{...}
 {vieweralsosee "ghlog" "help ghlog"}{...}
 {title:Title}
 
 {phang}
-{bf:ghtraffic} {hline 2} Views and clones of GitHub repositories in the last 14 days
+{bf:ghtraffic} {hline 2} Views of GitHub repositories in the last 14 days
 
 
 {title:Syntax}
@@ -25,12 +25,12 @@
 {title:Description}
 
 {pstd}
-{cmd:ghtraffic} displays the numbers GitHub shows under Insights > Traffic for each repository: views, unique
-visitors, clones and unique cloners in the last 14 days. The results are stored in {cmd:r()}. The data in memory are not
+{cmd:ghtraffic} displays the numbers GitHub shows under Insights > Traffic for each repository: views and unique
+visitors in the last 14 days. The results are stored in {cmd:r()}. The data in memory are not
 changed.
 
 {pstd}
-Visitors and cloners have no total, because the same person can visit several repositories.
+Visitors have no total, because the same person can visit several repositories.
 
 
 {title:Token}
@@ -59,12 +59,11 @@ variable {cmd:GHTRAFFIC_TOKEN} can be used instead.
 {p2col 5 16 20 2: Scalars}{p_end}
 {synopt:{cmd:r(N_repos)}}number of repositories{p_end}
 {synopt:{cmd:r(views)}}total views{p_end}
-{synopt:{cmd:r(clones)}}total clones{p_end}
 {p2col 5 16 20 2: Macros}{p_end}
 {synopt:{cmd:r(repos)}}repositories, in the order of the rows of {cmd:r(traffic)}{p_end}
 {synopt:{cmd:r(failed)}}repositories skipped because of an error{p_end}
 {p2col 5 16 20 2: Matrices}{p_end}
-{synopt:{cmd:r(traffic)}}one row per repository; columns views, visitors, clones, cloners{p_end}
+{synopt:{cmd:r(traffic)}}one row per repository; columns views and visitors{p_end}
 
 
 {title:AI disclosure}

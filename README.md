@@ -1,7 +1,7 @@
-# ghtraffic: views and clones of your GitHub repositories, in Stata
+# ghtraffic: views of your GitHub repositories, in Stata
 
 `ghtraffic` shows the numbers of GitHub's **Insights > Traffic** page for all your public repositories in one table:
-views, unique visitors, clones and unique cloners in the last 14 days, most viewed first. The results are stored in
+views and unique visitors in the last 14 days, most viewed first. The results are stored in
 `r()`, and the data in memory are not changed.
 
 Requires Stata 17 or later. So far, ghtraffic has been tested on Stata 19 on Windows.
@@ -40,11 +40,10 @@ matrix list r(traffic)
 | `repos(list)` | only these repositories, as `name` or `owner/name` |
 | `tokenfile(file)` | file with the token; default `.ghtraffic_token` in your user folder |
 
-Stored results: `r(N_repos)`, `r(views)`, `r(clones)`, `r(repos)`, `r(failed)` and the matrix `r(traffic)`; see
+Stored results: `r(N_repos)`, `r(views)`, `r(repos)`, `r(failed)` and the matrix `r(traffic)`; see
 `help ghtraffic`.
 
-GitHub keeps traffic numbers for 14 days only, and `ghtraffic` does not store them for longer. Clones include those made
-by automated tools.
+GitHub keeps traffic numbers for 14 days only, and `ghtraffic` does not store them for longer.
 
 ## Files
 
